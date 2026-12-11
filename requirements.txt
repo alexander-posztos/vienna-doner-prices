@@ -1,0 +1,6 @@
+# Dataset aggregation (build_dataset.py). chart.py uses the Python stdlib only.
+pandas>=2.0
+
+# Optional: discovery and LLM extraction pipeline under scraping/
+requests>=2.28
+openai>=1.40

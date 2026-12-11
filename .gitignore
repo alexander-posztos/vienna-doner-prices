@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment
+.env
+
+# Raw scraped data and batch files (never commit; only data/ aggregates ship)
+scraping/*.db
+scraping/restaurants.json
+**/restaurant_reviews*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite3
+*.jsonl
+*.batch.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
