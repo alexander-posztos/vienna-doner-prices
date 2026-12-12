@@ -1,6 +1,6 @@
 # Vienna Döner Prices vs. Inflation
 
-Döner sandwich prices in Vienna from 2019 to 2026, extracted from 204,337 Google Maps reviews across 921 kebab listings and compared against Austrian CPI (VPI 2020).
+Döner sandwich prices in Vienna from 2019 to 2026, extracted from 204,337 Google Maps reviews across 921 kebab listings and compared against Austrian CPI (VPI 2020). Companion dataset for [Dönerpreise in Wien versus Inflation](https://posztos.at/writing/doenerpreise-wien/) (German).
 
 ![Median Vienna döner sandwich price from 2019 to 2026 compared against Austrian CPI](doner_prices.svg)
 
